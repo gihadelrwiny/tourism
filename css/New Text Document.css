@@ -1,0 +1,325 @@
+.slide{
+ height: 700px !important;
+}
+.d-block{
+    height: 700px !important;
+    width: 1600px !important;
+}
+.carousel-indicators button{
+    height: 3px !important;
+    width:20px !important;
+    background-color: antiquewhite;
+   
+}
+.carousel-indicators{
+    margin-left: 300px!important;
+    margin-top: 50px !important;
+    margin-bottom: 50px !important;
+}
+.kjh{
+
+ margin-bottom: 20px !important;
+}
+.carousel-caption{
+    margin-bottom:50px;
+}
+.jj h2,.yy,.asd{
+    background: linear-gradient(to bottom, #2f1111db, #f3a112); 
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent; 
+}
+.page1{
+    background-color: white;
+    width:100%;
+    height:700px;
+}
+.line{
+    height: 1px;
+    width:100%;
+    background-color: black;
+}
+.panel-heading a,.ll,.kj,.yyy,.hjk{
+    background: linear-gradient(to bottom, #dbd5d5db, #f3a112); 
+    -webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent; 
+    list-style: none;
+    font-size: 20px;
+}
+.bb{
+    margin-bottom: 0 !important;
+}
+.gg{
+    box-sizing: border-box !important;
+    padding-left: 50px !important;
+    padding-right: 50px !important;
+    border-radius: 10px !important;
+   
+}
+.content2{
+    height:300px;
+    width:100%;
+    background-image: url(../images/photod.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+.gihad img{
+    height: 400px !important;
+}
+.gihad p{
+    margin-left: 35px;
+}
+.jl{
+    margin-right:-200px;
+    margin-top:-40px;
+}
+.fathy{
+    position:relative;
+}
+.fathy:before{
+    
+    left:0;
+    top:0;
+    position:absolute;
+    content: "";
+    width:0;
+    height:0;
+    background-color: rgb(236, 219, 198);
+    opacity:0.4;
+
+}
+.fathy:hover::before{
+    height: 100%;
+    width:100%;
+    transition: 2s;
+}
+.fathy:after{
+    
+    right:0;
+    bottom:0;
+    position:absolute;
+    content: "";
+    width:0;
+    height:0;
+    background-color: rgb(236, 219, 198);
+    opacity:0.4;
+
+}
+.fathy:hover::after{
+    height: 100%;
+    width:100%;
+    transition: 2s;
+}
+.content3{
+    background-image: url(../images/pexels-ezz7-1738536.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    height:300px;
+    position: relative; 
+}
+.oop{
+    background-color: #8B4513;
+    height: 100px;
+    position: relative; /* يمنع أي عنصر آخر من التداخل */
+    z-index: 2; /* يضمن أن العنصر لا يظهر فوق شيء آخر */
+}
+.item1{
+    background-image: url(../images/owner.jpg);
+    background-size: cover;
+    position:relative;
+    
+}
+.item2{
+    background-image: url(../images/photographer.jpg);
+    background-size: cover;
+    position:relative;
+  
+}
+.item3{
+    background-image: url(../images/guide.jpg);
+    background-size: cover; 
+    position:relative; 
+    
+}
+.gh{
+    position:absolute;
+    background-color: rgba(11, 11, 11, 0.5); ;
+    width:100%;
+    height:100%;
+   
+}
+.lk{
+    margin:20px;
+}
+.item:hover{
+   transform:scale(0.8);
+   transition:2s;
+}
+.item:hover .gh{
+   
+    transition:2s;
+    background-color: rgba(27, 17, 61, 0.656);
+    opacity:0,4;
+
+ }
+ .momen{
+    background-color: antiquewhite;
+    padding: 0;
+    height:400px;
+    
+    
+ }
+.alaa{
+    background-image: url(../images/omar-elsharawy-pwMbtwA9LRc-unsplash.jpg) ;
+    background-size: cover;
+    min-height: 300px;
+    background-position: center;
+    height:400px;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 20% 100%, 0 5%);
+ 
+ 
+}
+.fehmy{
+    background-image: url(../images/new2.jpg) ;
+    background-size: cover;
+    min-height: 300px;
+    background-position: center;
+    height:400px;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 20% 100%, 0 5%);
+}
+
+.hgg{
+   
+    background-color: antiquewhite;
+ 
+    box-shadow: -10px 10px 20px rgba(0, 0, 255, 0.184); 
+}
+.ismael{
+    background-image: url(../images/new3.jpg) ;
+    background-size: cover;
+    min-height: 300px;
+    background-position: center;
+    height:400px;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 20% 100%, 0 5%);
+    clip-path: polygon(0% 0%, 100% 0%, 100% 2%, 70% 100%, 0% 100%);
+}
+.eid{
+    background-image: url(../images/new4.jpg) ;
+    background-size: cover;
+    min-height: 300px;
+    background-position: center;
+    height:400px;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 20% 100%, 0 5%);
+    clip-path: polygon(0% 0%, 100% 0%, 100% 2%, 70% 100%, 0% 100%);
+}
+@media (max-width: 800px) {
+    .alaa {
+        background-image: url(../images/omar-elsharawy-pwMbtwA9LRc-unsplash.jpg);
+        background-size: cover;
+       height:400px;
+        min-height: 300px;
+        order:1;
+        clip-path: none;
+    }
+    .fehmy{
+        background-image: url(../images/new2.jpg);
+        background-size: cover;
+       height:400px;
+        min-height: 300px;
+        order:1;
+        clip-path: none;
+    }
+    .momen{
+        order:2;
+        background-color: antiquewhite;
+     padding-bottom:100px;
+   height:400px;
+    }
+   .hgg{
+    display:flex;
+   
+   
+   }
+   .hhh{
+    padding-top:100px;
+   }
+   .ismael{
+    clip-path: none;
+    background-image: url(../images/new3.jpg);
+    background-size: cover;
+   height:400px;
+    min-height: 300px;
+    order:1;
+   }
+   .eid{
+    clip-path: none;
+    background-image: url(../images/new4.jpg);
+    background-size: cover;
+   height:400px;
+    min-height: 300px;
+    order:1;
+   }
+   .hhh{
+    height:1000px;
+   }
+   
+}
+.arwa{
+    transition: 2s;
+}
+.momen:hover .arwa {
+    width:40% !important;
+    transition: 2s;
+}
+.page10{
+ 
+    background-color:#8B4513;;
+}
+.hager {
+    display: inline-block;
+    position: relative;
+   top: 20px; /* زودي الرقم حسب الحاجة */
+  }
+  .modal {
+  position: relative;
+  z-index: 1050;
+}
+@media(max-width:800px){
+    .uu{
+        margin-right:100px !important;
+        flex: none;
+    }
+    .ttt{
+    display:inline!important;
+    }
+    .ggg{
+        margin-left:200px!important;
+        display:block!important;
+    }
+}
+.nada{
+    position:absolute;
+    z-index:100;
+    margin-left:1450px;
+    z-index:10;
+   position:fixed;
+}
+.nada i{
+    font-size: 60px!important;
+    color:  #c5621b;
+    display:block;
+    margin-top:50px;   
+   
+   
+}
+.w-55 {
+    width: 55% !important;
+}
+@media(max-width:600px){
+    .w-55{
+        width: 75% !important;
+    }
+}
+.nada i:hover{
+    color:#8B4513; 
+
+}
